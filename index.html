@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-i18n="meta_title">KeiCare — อนาคตสายบริบาลญี่ปุ่น</title>
+<meta name="description" content="บล็อกภาษาไทย เกี่ยวกับสายอาชีพบริบาลและพยาบาลในญี่ปุ่นสำหรับชาวต่างชาติ">
+<link rel="stylesheet" href="style.css">
+<base target="_blank">
+<base target="_blank">
+<base target="_blank">
+</head>
+<body>
+
+<!-- ============ LANGUAGE GATE (เลือกภาษาก่อนใช้งาน) ============ -->
+<div class="lang-gate" id="langGate" role="dialog" aria-modal="true" aria-label="Choose language / 言語を選択 / เลือกภาษา">
+  <div class="lang-gate-card">
+    <span class="brand-mark lang-gate-mark">ケ</span>
+    <h2 class="lang-gate-title">เลือกภาษาของคุณ</h2>
+    <p class="lang-gate-sub">Please choose your language to continue<br>言語を選択してください · เลือกภาษาเพื่อเริ่มใช้งานเว็บไซต์</p>
+    <div class="lang-gate-options">
+      <button type="button" class="lang-gate-btn" data-lang="th">
+        <span class="lang-gate-flag">🇹🇭</span>
+        <span class="lang-gate-name">ภาษาไทย</span>
+        <span class="lang-gate-note">อ่านทั้งเว็บเป็นภาษาไทย</span>
+      </button>
+      <button type="button" class="lang-gate-btn" data-lang="ja">
+        <span class="lang-gate-flag">🇯🇵</span>
+        <span class="lang-gate-name">日本語</span>
+        <span class="lang-gate-note">サイト全体を日本語で表示</span>
+      </button>
+      <button type="button" class="lang-gate-btn" data-lang="en">
+        <span class="lang-gate-flag">🇬🇧</span>
+        <span class="lang-gate-name">English</span>
+        <span class="lang-gate-note">View the entire site in English</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a href="#home" class="brand" data-page="home">
+      <span class="brand-mark">ケ</span>
+      <span class="brand-text">KeiCare<span class="brand-sub" data-i18n="brand_sub">Japan Care Careers</span></span>
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="เมนูหลัก">
+      <a href="#home"  data-page="home"  class="nav-link" data-i18n="nav_home">หน้าแรก</a>
+      <a href="#blog"  data-page="blog"  class="nav-link" data-i18n="nav_blog">บทความ</a>
+      <a href="#refs"  data-page="refs"  class="nav-link" data-i18n="nav_refs">ข้อมูลอ้างอิง</a>
+      <div class="nav-actions-mobile">
+        <a href="#refs" class="btn btn-primary btn-nav-cta" data-page="refs" data-i18n="nav_refs">ข้อมูลอ้างอิง</a>
+      </div>
+    </nav>
+
+    <div class="lang-switch" id="langSwitch" role="group" aria-label="Language / 言語 / ภาษา">
+        <button type="button" class="lang-btn active" data-lang="th">ไทย</button>
+        <button type="button" class="lang-btn" data-lang="ja">日本語</button>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <div class="header-actions">
+      <button class="hamburger" id="hamburger" aria-label="เปิดเมนู" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="app">
+
+  <!-- ============ HOME ============ -->
+  <section class="page" id="page-home">
+    <div class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="hero-eyebrow" data-i18n="hero_eyebrow">บล็อกภาษาไทยสำหรับคนอยากทำงานบริบาลที่ญี่ปุ่น</p>
+          <h1 data-i18n="hero_title">อนาคตของสายอาชีพบริบาลในญี่ปุ่น เปิดกว้างสำหรับคุณ</h1>
+          <p class="hero-lead" data-i18n="hero_lead">รวบรวมข้อมูลที่จำเป็นทั้งหมดเกี่ยวกับอาชีพผู้ดูแลผู้สูงอายุและพยาบาลในญี่ปุ่นสำหรับชาวต่างชาติ ตั้งแต่คุณสมบัติ หน้าที่ อุปสรรค แนวทางปรับตัว ไปจนถึงอนาคตของอาชีพนี้</p>
+          <div class="hero-cta">
+            <a href="#blog" class="btn btn-primary" data-page="blog" data-i18n="cta_read">อ่านบทความ</a>
+            <a href="#refs" class="btn btn-ghost" data-page="refs" data-i18n="cta_refs">ข้อมูลอ้างอิง</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="stat-row">
+            <div class="stat"><span class="stat-num" data-i18n="stat1_n">29.3%</span><span class="stat-label" data-i18n="stat1_l">ของประชากรญี่ปุ่นมีอายุ 65 ปีขึ้นไป สูงที่สุดในโลก</span></div>
+            <div class="stat"><span class="stat-num" data-i18n="stat2_n">+60k</span><span class="stat-label" data-i18n="stat2_l">ตำแหน่งงานบริบาลที่ยังว่างทั่วประเทศ</span></div>
+          </div>
+          <div class="stat-row">
+            <div class="stat"><span class="stat-num" data-i18n="stat3_n">2 ภาษา</span><span class="stat-label" data-i18n="stat3_l">เว็บนี้แปลไทยให้อ่านง่าย คุณโฟกัสแค่เรียนภาษาญี่ปุ่น</span></div>
+            <div class="stat"><span class="stat-num" data-i18n="stat4_n">N2</span><span class="stat-label" data-i18n="stat4_l">ระดับภาษาญี่ปุ่นเป้าหมายสำหรับผู้ดูแลมืออาชีพ</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container section">
+      <div class="section-head">
+        <h2 data-i18n="start_h">เริ่มต้นจากตรงไหนดี</h2>
+        <p data-i18n="start_p">เลือกหัวข้อที่ตรงกับขั้นตอนของคุณที่สุด</p>
+      </div>
+      <div class="topic-grid">
+        <a href="#blog" class="topic-card" data-page="blog">
+          <div class="topic-icon">📋</div>
+          <h3 data-i18n="t1_h">คุณสมบัติผู้สมัคร</h3>
+          <p data-i18n="t1_p">อายุ สุขภาพร่างกาย และเอกสารที่ต้องเตรียมก่อนสมัครงานบริบาลในญี่ปุ่น</p>
+        </a>
+        <a href="#blog" class="topic-card" data-page="blog">
+          <div class="topic-icon">🧑‍⚕️</div>
+          <h3 data-i18n="t2_h">หน้าที่งานบริบาล</h3>
+          <p data-i18n="t2_p">ทำอะไรบ้างในชีวิตประจำวัน ตั้งแต่ช่วยกิน ช่วยอาบน้ำ ไปจนถึงการเคลื่อนไหวร่างกาย</p>
+        </a>
+        <a href="#blog" class="topic-card" data-page="blog">
+          <div class="topic-icon">🌏</div>
+          <h3 data-i18n="t3_h">อุปสรรคและการปรับตัว</h3>
+          <p data-i18n="t3_p">อากาศ สังคม วัฒนธรรม ต่างจากไทยมากแค่ไหน แล้วจะเอาอยู่อย่างไร</p>
+        </a>
+        <a href="#blog" class="topic-card" data-page="blog">
+          <div class="topic-icon">🔭</div>
+          <h3 data-i18n="t4_h">อนาคตของอาชีพ</h3>
+          <p data-i18n="t4_p">ทำไมช่วง 5–10 ปีข้างหน้าคือช่วงเวลาทองของคนที่อยากเข้าสายนี้</p>
+        </a>
+      </div>
+    </div>
+
+    <div class="band">
+      <div class="container band-inner">
+        <h2 data-i18n="band_h">บทความล่าสุด</h2>
+        <div class="band-grid" id="latestPosts"></div>
+        <div class="band-cta">
+          <a href="#blog" class="btn btn-light" data-page="blog" data-i18n="band_cta">ดูบทความทั้งหมด →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BLOG ============ -->
+  <section class="page" id="page-blog">
+    <div class="container section page-top">
+      <p class="page-eyebrow" data-i18n="blog_eyebrow">บทความ</p>
+      <h1 data-i18n="blog_h1">คลังบทความทั้งหมด</h1>
+      <div class="filter-bar" id="filterBar">
+        <button class="chip active" data-tag="all" data-i18n="chip_all">ทั้งหมด</button>
+        <button class="chip" data-tag="intro" data-i18n="chip_intro">แนะนำอาชีพ</button>
+        <button class="chip" data-tag="qualify" data-i18n="chip_qualify">คุณสมบัติ</button>
+        <button class="chip" data-tag="duty" data-i18n="chip_duty">หน้าที่การทำงาน</button>
+        <button class="chip" data-tag="obstacle" data-i18n="chip_obstacle">อุปสรรค</button>
+        <button class="chip" data-tag="future" data-i18n="chip_future">อนาคตอาชีพ</button>
+      </div>
+      <div class="post-grid" id="postGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============ REFERENCES ============ -->
+  <section class="page" id="page-refs">
+    <div class="container section page-top">
+      <p class="page-eyebrow" data-i18n="refs_eyebrow">ข้อมูลอ้างอิง</p>
+      <h1 data-i18n="refs_h1">แหล่งข้อมูลอ้างอิง</h1>
+      <p class="page-lead" data-i18n="refs_lead">บทความทุกเรื่องบนเว็บไซต์นี้สรุปและแปลจากแหล่งข้อมูลทางการของญี่ปุ่นและหน่วยงานที่เกี่ยวข้อง ผู้อ่านสามารถตรวจสอบข้อมูลฉบับเต็มได้จากลิงก์ด้านล่าง</p>
+
+      <div class="refs-grid">
+        <a class="ref-card" href="https://www.moj.go.jp/isa/" target="_blank" rel="noopener">
+          <div>
+            <h3 data-i18n="ref1_h">出入国在留管理庁 (สำนักงานตรวจคนเข้าเมืองญี่ปุ่น)</h3>
+            <p data-i18n="ref1_p">ข้อมูลวีซ่าและสถานะการพำนักทุกประเภท เช่น 特定技能 (Specified Skilled Worker), 技人国 และการต่ออายุ — www.moj.go.jp/isa</p>
+          </div>
+        </a>
+        <a class="ref-card" href="https://www.mhlw.go.jp/" target="_blank" rel="noopener">
+          <div>
+            <h3 data-i18n="ref2_h">厚生労働省 (กระทรวงสาธารณสุข แรงงาน และสวัสดิการญี่ปุ่น)</h3>
+            <p data-i18n="ref2_p">นโยบายการรับแรงงานต่างชาติสายบริบาล การสอบ 介護福祉士 และ 看護師国家試験 รวมถึงมาตรฐานสถานพยาบาล — www.mhlw.go.jp</p>
+          </div>
+        </a>
+        <a class="ref-card" href="https://www.ssw.go.jp/" target="_blank" rel="noopener">
+          <div>
+            <h3 data-i18n="ref3_h">特定技能ポータルサイト (เว็บไซต์ทางการของโครงการ SSW)</h3>
+            <p data-i18n="ref3_p">รายชื่อสาขาอาชีพที่รับสมัคร เงื่อนไขการสมัคร และข้อมูลการสอบวัดระดับสำหรับวีซ่า 特定技能 — www.ssw.go.jp</p>
+          </div>
+        </a>
+        <a class="ref-card" href="https://www.thaiembassy.jp/" target="_blank" rel="noopener">
+          <div>
+            <h3 data-i18n="ref4_h">สถานเอกอัครราชทูตไทย ณ กรุงโตเกียว</h3>
+            <p data-i18n="ref4_p">บริการคนไทยในญี่ปุ่น ข้อมูลรับรองเอกสาร และข่าวสารแรงงานไทยในญี่ปุ่น — www.thaiembassy.jp</p>
+          </div>
+        </a>
+        <a class="ref-card" href="https://www.mofa.go.th/" target="_blank" rel="noopener">
+          <div>
+            <h3 data-i18n="ref5_h">กระทรวงการต่างประเทศ (ไทย)</h3>
+            <p data-i18n="ref5_p">คำแนะนำสำหรับคนไทยที่จะเดินทางไปทำงานต่างประเทศ และการตรวจสอบบริษัทจัดหางานที่ถูกต้อง — www.mofa.go.th</p>
+          </div>
+        </a>
+        <a class="ref-card" href="https://www.doe.go.th/" target="_blank" rel="noopener">
+          <div>
+            <h3 data-i18n="ref6_h">กรมการจัดหางาน กระทรวงแรงงาน (ไทย)</h3>
+            <p data-i18n="ref6_p">ทะเบียนบริษัทจัดหางานไทย–ญี่ปุ่นที่ได้รับอนุญาต และกระบวนการยื่นคำขอไปทำงานต่างประเทศถูกต้องตามกฎหมาย — www.doe.go.th</p>
+          </div>
+        </a>
+      </div>
+
+      <div class="refs-note">
+        <h3 data-i18n="note_h">ข้อควรทราบ</h3>
+        <ul>
+          <li data-i18n="note_i1">ข้อมูลในบทความเป็นการสรุปเพื่อความเข้าใจ ไม่ใช่คำแนะนำทางกฎหมาย นโยบายวีซ่าและค่าธรรมเนียมอาจเปลี่ยนแปลงได้ทุกปี</li>
+          <li data-i18n="note_i2">ก่อนตัดสินใจยื่นสมัคร ควรตรวจสอบข้อมูลล่าสุดกับหน่วยงานทางการทั้งสองประเทศเสมอ</li>
+          <li data-i18n="note_i3">หากพบบริษัทจัดหางานที่เรียกเก็บเงินผิดปกติหรือให้ข้อมูลเท็จ สามารถแจ้ง กรมการจัดหางาน หรือสถานทูตได้ทันที</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ POST DETAIL ============ -->
+  <section class="page" id="page-post">
+    <div class="container section page-top post-detail" id="postDetail"></div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark">ケ</span>
+      <div><strong>KeiCare</strong><p data-i18n="foot_p">บล็อกภาษาไทยเพื่ออนาคตสายบริบาลในญี่ปุ่น</p></div>
+    </div>
+    <nav class="footer-nav">
+      <a href="#home" data-page="home">หน้าแรก</a>
+      <a href="#blog" data-page="blog">บทความ</a>
+      <a href="#refs" data-page="refs">ข้อมูลอ้างอิง</a>
+    </nav>
+    <p class="footer-note" data-i18n="foot_n">© 2026 KeiCare · ข้อมูลในบทความเป็นความรู้ทั่วไป โปรดตรวจสอบกับหน่วยงานทางการเสมอ (ดูหน้าข้อมูลอ้างอิง)</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
